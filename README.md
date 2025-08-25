@@ -111,7 +111,7 @@ MIT.
 
 ### How does it work?
 
-It uses the `hash` function (default is BKDRHash) to calculate the hash of the given string.
+It uses the `hash` function (default is SHA256) to calculate the hash of the given string.
 
 ```
 Hue = hash % 359. (Note that 359 is a prime)
